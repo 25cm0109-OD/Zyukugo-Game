@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">0109Zyukugo</string>
+    <string name="txtup" />
+    <string name="txtU">熟</string>
+    <string name="txtL">遊</string>
+    <string name="txtD">戯</string>
+    <string name="txtR">語</string>
+    <string name="txtd">↓</string>
+    <string name="txtr">→</string>
+    <string name="txtAns">＿</string>
+    <string name="btnconfirmation">確認</string>
+    <string name="btngive_up">ギブアップ</string>
+    <string name="txtbtnreset">再挑戦</string>
+    <string name="txtspnumber">問題数</string>
+    <string-array name="num_list">
+        <item>1</item>
+        <item>5</item>
+        <item>8</item>
+        <item>10</item>
+        <item>15</item>
+        <item>20</item>
+    </string-array>
+</resources>
