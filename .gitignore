@@ -1,0 +1,41 @@
+# --- Build Artifacts ---
+bin/
+gen/
+out/
+build/
+.gradle/
+ASSET_CATALOG_BAK/
+
+# --- Android Studio / IntelliJ ---
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.idea/caches/
+.idea/libraries/
+*.iml
+*.iws
+*.ipr
+captures/
+.externalNativeBuild/
+.cxx/
+
+# --- Local Configuration (DO NOT SHARE) ---
+local.properties
+
+# --- Log files ---
+*.log
+
+# --- OS generated files ---
+.DS_Store
+Thumbs.db
+
+# --- Keystore (Security) ---
+# リリース用の鍵は絶対にコミットしないでください
+*.jks
+*.keystore
+*.p12
+
+# --- Google Services ---
+# プロジェクトによって異なりますが、Firebase等を利用する場合は注意
+# google-services.json
